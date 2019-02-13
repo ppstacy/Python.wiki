@@ -28,10 +28,10 @@ First, pulled results of question "Did you sign up for the box in order to get a
 
 
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Box2 Retention | Box3 Retention | Box4 Retention | # of Customers | 
-|:--------------------------------------------:|:----------------:|:----------------:|:----------------:|:----------------:| 
-| Survey Customers | 85.3%         | 86.5%         | 89.4%         | 8,771           | 
-| FOREO Customers | 79.6%         | 84.1%         | 88.8%         | 3,832           | 
-| % Difference     | -5.7%         | -2.4%         | -0.6%         |                | 
+|:----------------------------------------------------------------------------------:|:----------------:|:----------------:|:----------------:|:----------------:| 
+|   Survey Customers  | 85.3%         | 86.5%         | 89.4%         | 8,771           | 
+|   FOREO Customers   | 79.6%         | 84.1%         | 88.8%         | 3,832           | 
+|   % Difference      | -5.7%         | -2.4%         | -0.6%         |                 | 
 
 * Breakdown the results for other products customers signed up for 1802 Summer box, actually FOREO customers was starting to improve the retention rate since Box 3 and with this trend retention rate for following seasons probably will be very close to overall 1802 cohort.
 
