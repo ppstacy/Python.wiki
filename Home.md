@@ -15,7 +15,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 * Based on following results of survey question "_Did you sign up for the box in order to get a particular item(s)? Which one(s)? Check all that apply_", among all past three seasons FOREO LUNA™ fofo is definitly the hero product with the highest signed up rate so far. 
 * Majority (80.6%) of Spring customers signed up for the box not one single hero product, this was much higher than both Summer and Fall. Please reference the appendix for more by product details if interested.
 
-|&nbsp;&nbsp;Box&nbsp;Season&nbsp;&nbsp;| % of Customers Signed Up for Box | % of Customers Signed Up for Hero Product |&nbsp;Hero&nbsp;&nbsp;Product&nbsp;| % of Customers Signed Up for Other Products |
+|&nbsp;&nbsp;Box&nbsp;Season&nbsp;&nbsp;| % Signed Up for Box | % Signed Up for Hero Product |&nbsp;&nbsp;Hero&nbsp;&nbsp;Product&nbsp;&nbsp;| % Signed Up for Other Products |
 |:---------------------------:|:--------------------------------------:|:--------------------------------------:|:------------------:|:------------------:| 
 |  2018 Spring  | 80.6%                                | 8.7%                                | Rachel Pally Reversible Clutch |  10.7%                                
 |  2018 Summer  | 43.7%                                | 45.4%                                | FOREO LUNA™ fofo |  10.9%      
@@ -27,8 +27,8 @@ First, pulled results of question "Did you sign up for the box in order to get a
 * Comparing the retention rate of customers responded to the products survey vs. customers who signed up for FOREO, FOREO cohort was 5.7% lower for Box2 and 2.4% for Box3 but only 0.6% for this Spring (data update as of 2/12/2019). This gap is becoming much smaller after first two seasons.
 
 
-|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Box2 Retention | Box3 Retention | Box4 Retention | # of Customers | 
-|:----------------------------------------------------------------------------------|:----------------:|:----------------:|:----------------:|:----------------:| 
+|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Box2 Retention | Box3 Retention | Box4 Retention | # of Customers | 
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------:|:----------------:|:----------------:|:----------------:| 
 |Survey Customers| 85.3%         | 86.5%         | 89.4%         | 8,771           | 
 |FOREO Customers| 79.6%         | 84.1%         | 88.8%         | 3,832           | 
 |% Difference| -5.7%         | -2.4%         | -0.6%         |                 | 
