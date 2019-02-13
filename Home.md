@@ -27,7 +27,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 * Comparing the retention rate of customers responded to the products survey vs. customers who signed up for FOREO, FOREO cohort was 5.7% lower for Box2 and 2.4% for Box3 but only 0.6% for this Spring (data update as of 2/12/2019). This gap is becoming much smaller after first two seasons.
 
 
-|                             | Box2 Retention | Box3 Retention | Box4 Retention | # of Customers | 
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Box2 Retention | Box3 Retention | Box4 Retention | # of Customers | 
 |:---------------------------:|:----------------:|:----------------:|:----------------:|:----------------:| 
 | Survey Customers | 85.3%         | 86.5%         | 89.4%         | 8,771           | 
 | FOREO LUNA™ fofo | 79.6%         | 84.1%         | 88.8%         | 3,832           | 
@@ -40,7 +40,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 
 ## Appendix
 #### Signed Up Question Results Breakdown by Product for 2018 Spring (Top 10):
-|&nbsp;&nbsp;Products&nbsp;&nbsp;| Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | Box4 Retention | Box5 Retention | 
+|&nbsp;&nbsp;&nbsp;&nbsp;Products&nbsp;&nbsp;&nbsp;&nbsp;| Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | Box4 Retention | Box5 Retention | 
 |:-------------------------------------------------------------------------:|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:| 
 | I signed up for the box before knowing which products would be included | 93.1%            | 4569           | 80.6%          | 91.1%          | 90.7%          | 91.5%          | 84.5%          | 
 | Rachel Pally Reversible Clutch                                          | 93.1%            | 491            | 8.7%           | 90.0%          | 88.7%          | 92.9%          | 84.1%          | 
@@ -56,7 +56,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 
 
 #### Signed Up Question Results Breakdown by Product for 2018 Summer (Top 10):
-|&nbsp;&nbsp;Products&nbsp;&nbsp;| Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | Box4 Retention |
+|&nbsp;&nbsp;&nbsp;&nbsp;Products&nbsp;&nbsp;&nbsp;&nbsp;| Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | Box4 Retention |
 |:-------------------------------------------------------------------------:|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|
 | FOREO LUNA™ fofo                                                           | 85.3%            | 3833           | 43.7%          | 79.6%          | 84.1%          | 88.8%          | 
 | I signed up for the box before knowing which products would be included    | 85.3%            | 3981           | 45.4%          | 90.3%          | 89.2%          | 90.4%          | 
@@ -71,7 +71,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 
 
 #### Signed Up Question Results Breakdown by Product for 2018 Fall (Top 10):
-|&nbsp;&nbsp;Products&nbsp;&nbsp;| Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | 
+|&nbsp;&nbsp;&nbsp;&nbsp;Products&nbsp;&nbsp;&nbsp;&nbsp;| Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | 
 |:-------------------------------------------------------------------------:|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
 | I signed up for the box before knowing which products would be included | 84.8%            | 10629          | 56.9%          | 88.2%          | 88.8%          | 
 | Vince Camuto Luck Tote                                                  | 84.8%            | 4345           | 23.3%          | 80.9%          | 86.5%          | 
