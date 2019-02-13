@@ -28,7 +28,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 
 
 |&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Box2 Retention | Box3 Retention | Box4 Retention | # of Customers | 
-|:----------------------------------------------------------------------------------:|:----------------:|:----------------:|:----------------:|:----------------:| 
+|:----------------------------------------------------------------------------------|:----------------:|:----------------:|:----------------:|:----------------:| 
 |Survey Customers| 85.3%         | 86.5%         | 89.4%         | 8,771           | 
 |FOREO Customers| 79.6%         | 84.1%         | 88.8%         | 3,832           | 
 |% Difference| -5.7%         | -2.4%         | -0.6%         |                 | 
@@ -41,7 +41,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 ## Appendix
 #### Signed Up Question Results Breakdown by Product for 2018 Spring (Top 10):
 |Products &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | Box4 Retention | Box5 Retention | 
-|:---------------------------------------------------------------------------------------------------------:|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:| 
+|:---------------------------------------------------------------------------------------------------------|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:| 
 | I signed up for the box before knowing which products would be included       | 93.1%            | 4569           | 80.6%          | 91.1%          | 90.7%          | 91.5%          | 84.5%          | 
 | Rachel Pally Reversible Clutch                                          | 93.1%            | 491            | 8.7%           | 90.0%          | 88.7%          | 92.9%          | 84.1%          | 
 | Other                                                                   | 93.1%            | 454            | 8.0%           | 89.7%          | 88.2%          | 92.5%          | 80.1%          | 
@@ -57,7 +57,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 
 #### Signed Up Question Results Breakdown by Product for 2018 Summer (Top 10):
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Products &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|  Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | Box4 Retention |
-|:-------------------------------------------------------------------------:|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|
+|:-------------------------------------------------------------------------|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|
 | FOREO LUNA™ fofo                                                           | 85.3%            | 3833           | 43.7%          | 79.6%          | 84.1%          | 88.8%          | 
 | I signed up for the box before knowing which products would be included    | 85.3%            | 3981           | 45.4%          | 90.3%          | 89.2%          | 90.4%          | 
 | tarte tarteist™ PRO glow highlight & contour palette                       | 85.3%            | 1202           | 13.7%          | 80.4%          | 81.6%          | 90.4%          | 
@@ -72,7 +72,7 @@ First, pulled results of question "Did you sign up for the box in order to get a
 
 #### Signed Up Question Results Breakdown by Product for 2018 Fall (Top 10):
 |&nbsp;&nbsp;&nbsp;&nbsp;Products&nbsp;&nbsp;&nbsp;&nbsp;| Survey Retention | # of Customers | % of Customers | Box2 Retention | Box3 Retention | 
-|:-------------------------------------------------------------------------:|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
+|:-------------------------------------------------------------------------|:------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
 | I signed up for the box before knowing which products would be included | 84.8%            | 10629          | 56.9%          | 88.2%          | 88.8%          | 
 | Vince Camuto Luck Tote                                                  | 84.8%            | 4345           | 23.3%          | 80.9%          | 86.5%          | 
 | Alfred Teapot                                                           | 84.8%            | 2328           | 12.5%          | 80.3%          | 86.4%          | 
